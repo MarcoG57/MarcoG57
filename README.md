@@ -5,4 +5,4 @@ Hi, I'm Marco. I spend a lot of my free time playing around with AI agents, and 
 
 I also made **[RAG_Phinha](https://github.com/MarcoG57/RAG_Phinha)** with two friends for a hackathon: it works out which football team has the ball from the positions of the players and the ball, without the video.
 
-[Everything I've had accepted in other people's projects](https://github.com/search?q=author%3AMarcoG57+is%3Apr+is%3Amerged+-user%3AMarcoG57&type=pullrequests)
+[My merged pull requests](https://github.com/search?q=author%3AMarcoG57+is%3Apr+is%3Amerged+-user%3AMarcoG57&type=pullrequests)
